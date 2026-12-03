@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Sign in to Nimbus Desk</title>
+<style>body{font-family:system-ui;max-width:28rem;margin:5rem auto;color:#18324b}label,input,button{display:block;width:100%;margin:1rem 0}input,button{padding:.75rem;box-sizing:border-box}button{background:#326bb3;color:white;border:0;border-radius:.5rem}</style>
+</head><body><h1>Welcome back</h1><p>Sign in with your workspace account.</p>
+<form action="{{ url_for('login') }}" method="post">
+{% if error %}<p>{{ error|e }}</p>{% endif %}
+<label>Email<input type="email" name="email" required autocomplete="username"></label>
+<label>Password<input type="password" name="password" required autocomplete="current-password"></label>
+<button type="submit">Sign in</button></form></body></html>
