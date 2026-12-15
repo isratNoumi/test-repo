@@ -1,0 +1,6 @@
+{
+ "recall": 0.26,
+ "trap_false_positive_rate": 0.05714285714285714,
+ "detected": 26,
+ "traps_flagged": 2
+}
