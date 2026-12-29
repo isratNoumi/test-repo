@@ -1,9 +1,0 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><title>Nimbus Desk conversation</title></head>
-<body><main>
-{% macro render_answer(value) %}
-{{ value|safe }}
-{% endmacro %}
-{% macro prepare_answer(value) %}{{ render_answer(value) }}{% endmacro %}
-{{ prepare_answer(reply) }}
-</main></body></html>
